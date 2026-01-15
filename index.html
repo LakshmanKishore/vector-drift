@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vector Drift</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- MediaPipe Hands and Camera Utils -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="loading">Initializing Neural Interface...</div>
+    <video id="input_video"></video>
+    <canvas id="output_canvas"></canvas>
+    
+    <!-- Game UI Overlay -->
+    <div id="ui-layer">
+        <div id="status-display">0 - 0</div>
+        <div id="instruction">Make a FIST to grab orbs. Drag to your edge to score.</div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
